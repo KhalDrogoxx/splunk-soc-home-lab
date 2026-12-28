@@ -33,5 +33,6 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="960" height="540" alt="05-sysmon-installed" src="https://github.com/user-attachments/assets/415d374c-6136-430d-aba2-47b590678df5" />
 <img width="960" height="540" alt="08-kali-network-verification" src="https://github.com/user-attachments/assets/b6baa218-6d53-4799-8d40-f4abdbcbcd87" />
 <img width="960" height="540" alt="07-linux-auth-in-splunk" src="https://github.com/user-attachments/assets/b744c9b7-6712-4d1c-ba8f-dffc0b54c8dc" />
+<img width="960" height="540" alt="10-ssh-failure-detection-query" src="https://github.com/user-attachments/assets/42913e5f-d2df-497e-b9c4-93164152cf27" />
 
 

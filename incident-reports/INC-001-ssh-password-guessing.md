@@ -108,26 +108,25 @@ The investigation involved:
 
 <img width="960" height="540" alt="07-linux-auth-in-splunk" src="https://github.com/user-attachments/assets/0868710a-b62b-4173-a7f4-8d35dd7a1df2" />
 
-
 ### SPL Detection Rule
 
-![Detection Rule](../screenshots/10-ssh-failure-detection-query.png)
+<img width="960" height="540" alt="10-ssh-failure-detection-query" src="https://github.com/user-attachments/assets/3d994c56-24a4-4de1-a176-091844048121" />
 
 ### Automated Alert
 
-![Triggered Alert](../screenshots/11-ssh-authentication-alert-triggered.png)
+<img width="960" height="540" alt="11-ssh-authentication-alert-triggered" src="https://github.com/user-attachments/assets/09bd1252-03a0-4931-ac2b-0a8630d8e6d6" />
 
 ### Alert Investigation
 
-![Alert Investigation](../screenshots/12-ssh-alert-investigation.png)
+<img width="1920" height="1080" alt="12-ssh-alert-investigation" src="https://github.com/user-attachments/assets/fa9943bd-d9fc-4cbe-a085-e4666bb3537e" />
 
 ### Successful Login Investigation
 
-![Successful Login Check](../screenshots/13-ssh-successful-login-check.png)
+<img width="960" height="540" alt="13-ssh-successful-login-check" src="https://github.com/user-attachments/assets/a02d7faf-177d-45f8-b6a2-c55d698d0c26" />
 
 ### Incident Timeline
 
-![Incident Timeline](../screenshots/14-ssh-incident-timeline.png)
+<img width="960" height="540" alt="14-ssh-incident-timeline" src="https://github.com/user-attachments/assets/35bd5641-c630-4ef3-9b68-e228dd73097f" />
 
 ## Conclusion
 

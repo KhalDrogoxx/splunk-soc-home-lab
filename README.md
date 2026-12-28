@@ -1,4 +1,3 @@
-<img width="960" height="540" alt="08-kali-network-verification" src="https://github.com/user-attachments/assets/b6baa218-6d53-4799-8d40-f4abdbcbcd87" />
 # Splunk SOC Home Lab
 
 A beginner SOC lab built in VirtualBox to practice log collection, detection
@@ -32,5 +31,6 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="1280" height="800" alt="02-splunkd-service-active" src="https://github.com/user-attachments/assets/ce2d9077-13f8-435e-945d-e9c21f47c605" />
 <img width="960" height="540" alt="01-virtualbox-vms" src="https://github.com/user-attachments/assets/0a763f0c-7e04-4df2-8864-17bb67fcee55" /><img width="960" height="540" alt="06-sysmon-in-splunk" src="https://github.com/user-attachments/assets/290a857f-1c96-4c37-b763-41f518d3fc18" />
 <img width="960" height="540" alt="05-sysmon-installed" src="https://github.com/user-attachments/assets/415d374c-6136-430d-aba2-47b590678df5" />
+<img width="960" height="540" alt="08-kali-network-verification" src="https://github.com/user-attachments/assets/b6baa218-6d53-4799-8d40-f4abdbcbcd87" />
 
 

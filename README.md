@@ -35,6 +35,10 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="960" height="540" alt="07-linux-auth-in-splunk" src="https://github.com/user-attachments/assets/b744c9b7-6712-4d1c-ba8f-dffc0b54c8dc" />
 <img width="960" height="540" alt="10-ssh-failure-detection-query" src="https://github.com/user-attachments/assets/42913e5f-d2df-497e-b9c4-93164152cf27" />
 <img width="960" height="540" alt="11-ssh-authentication-alert-triggered" src="https://github.com/user-attachments/assets/a32723e9-3f9a-48f7-ae0e-8f3e524b9ee8" />
+<img width="960" height="540" alt="13-ssh-successful-login-check" src="https://github.com/user-attachments/assets/ec0c4c66-2ce9-41f0-96e3-80b96087192e" />
+<img width="960" height="540" alt="14-ssh-incident-timeline" src="https://github.com/user-attachments/assets/edda2e50-24eb-4bf4-bab6-34dfbf282029" />
+
+
 
 
 

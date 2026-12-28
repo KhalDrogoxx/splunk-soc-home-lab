@@ -106,7 +106,8 @@ The investigation involved:
 
 ### Failed SSH Authentication
 
-![Failed SSH Authentication](<img width="960" height="540" alt="07-linux-auth-in-splunk" src="https://github.com/user-attachments/assets/b744c9b7-6712-4d1c-ba8f-dffc0b54c8dc" />)
+<img width="960" height="540" alt="07-linux-auth-in-splunk" src="https://github.com/user-attachments/assets/0868710a-b62b-4173-a7f4-8d35dd7a1df2" />
+
 
 ### SPL Detection Rule
 

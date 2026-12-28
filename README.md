@@ -50,6 +50,8 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="960" height="540" alt="14-ssh-incident-timeline" src="https://github.com/user-attachments/assets/edda2e50-24eb-4bf4-bab6-34dfbf282029" />
 <img width="960" height="540" alt="15-ubuntu-firewall-configuration" src="https://github.com/user-attachments/assets/2cc32581-40bf-4ae2-93ec-b94a209e5735" />
 <img width="960" height="540" alt="16-ubuntu-firewall-log-validation" src="https://github.com/user-attachments/assets/cac5fb09-c200-430b-bc82-af5d5b9130f1" />
+<img width="960" height="540" alt="17-firewall-log-ingestion" src="https://github.com/user-attachments/assets/c2bd85dd-2bb4-4b82-9efa-6a89b31c1367" />
+
 
 
 

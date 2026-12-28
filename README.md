@@ -1,3 +1,4 @@
+<img width="960" height="540" alt="08-kali-network-verification" src="https://github.com/user-attachments/assets/b6baa218-6d53-4799-8d40-f4abdbcbcd87" />
 # Splunk SOC Home Lab
 
 A beginner SOC lab built in VirtualBox to practice log collection, detection

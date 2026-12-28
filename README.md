@@ -48,6 +48,8 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="960" height="540" alt="11-ssh-authentication-alert-triggered" src="https://github.com/user-attachments/assets/a32723e9-3f9a-48f7-ae0e-8f3e524b9ee8" />
 <img width="960" height="540" alt="13-ssh-successful-login-check" src="https://github.com/user-attachments/assets/ec0c4c66-2ce9-41f0-96e3-80b96087192e" />
 <img width="960" height="540" alt="14-ssh-incident-timeline" src="https://github.com/user-attachments/assets/edda2e50-24eb-4bf4-bab6-34dfbf282029" />
+<img width="960" height="540" alt="15-ubuntu-firewall-configuration" src="https://github.com/user-attachments/assets/2cc32581-40bf-4ae2-93ec-b94a209e5735" />
+
 
 
 

@@ -14,15 +14,26 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 
 ## Progress
 
+## Progress
+
 - [x] VirtualBox installed, Kali VM configured
 - [x] Splunk Enterprise installed on Ubuntu Server
 - [x] Splunk running as a systemd service (auto-starts on boot)
 - [x] `soc_lab` index created, receiving port 9997 enabled
-- [x] Windows VM with Sysmon and Splunk Universal Forwarder, sending to splunk
-- [x] Linux log forwarding
+- [x] Windows host with Sysmon and Splunk Universal Forwarder
+- [x] Linux authentication log monitoring
+- [x] Kali host-only network configuration
 - [ ] Attack simulations from Kali
+  - [x] SSH password guessing
+  - [ ] Network reconnaissance
 - [ ] Detection searches, alerts and dashboard
+  - [x] SSH detection search
+  - [x] Automated SSH alert
+  - [ ] Network reconnaissance detection
+  - [ ] SOC monitoring dashboard
 - [ ] Incident reports with MITRE ATT&CK mapping
+  - [x] INC-001 - SSH Password Guessing
+  - [ ] INC-002 - Network Reconnaissance
 
 ## Setup screenshots
 

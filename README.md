@@ -10,6 +10,7 @@ and incident analysis with Splunk.
 | Ubuntu Server 25.04 | Splunk Enterprise server | NAT + Host-only |
 | Windows | Victim endpoint (Sysmon + Universal Forwarder) | Host-only |
 | Kali Linux | Attacker | Host-only |
+note: monitored windows machine is my laptop, cause the windows VM didn't run.
 
 ## Progress
 
@@ -17,7 +18,7 @@ and incident analysis with Splunk.
 - [x] Splunk Enterprise installed on Ubuntu Server
 - [x] Splunk running as a systemd service (auto-starts on boot)
 - [x] `soc_lab` index created, receiving port 9997 enabled
-- [ ] Windows VM with Sysmon and Splunk Universal Forwarder
+- [x] Windows VM with Sysmon and Splunk Universal Forwarder, sending to splunk
 - [ ] Linux log forwarding
 - [ ] Attack simulations from Kali
 - [ ] Detection searches, alerts and dashboard
@@ -28,5 +29,7 @@ and incident analysis with Splunk.
 <img width="960" height="540" alt="06-soc-lab-index" src="https://github.com/user-attachments/assets/7c1ffb92-cb5d-43e3-b52c-ff3de0937165" />
 <img width="960" height="540" alt="05-splunk-home" src="https://github.com/user-attachments/assets/cc8fee1f-2b61-40cb-8f91-f412c39a1556" />
 <img width="1280" height="800" alt="02-splunkd-service-active" src="https://github.com/user-attachments/assets/ce2d9077-13f8-435e-945d-e9c21f47c605" />
-<img width="960" height="540" alt="01-virtualbox-vms" src="https://github.com/user-attachments/assets/0a763f0c-7e04-4df2-8864-17bb67fcee55" />
+<img width="960" height="540" alt="01-virtualbox-vms" src="https://github.com/user-attachments/assets/0a763f0c-7e04-4df2-8864-17bb67fcee55" /><img width="960" height="540" alt="06-sysmon-in-splunk" src="https://github.com/user-attachments/assets/290a857f-1c96-4c37-b763-41f518d3fc18" />
+<img width="960" height="540" alt="05-sysmon-installed" src="https://github.com/user-attachments/assets/415d374c-6136-430d-aba2-47b590678df5" />
+
 

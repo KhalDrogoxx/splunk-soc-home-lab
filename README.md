@@ -49,6 +49,8 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="960" height="540" alt="13-ssh-successful-login-check" src="https://github.com/user-attachments/assets/ec0c4c66-2ce9-41f0-96e3-80b96087192e" />
 <img width="960" height="540" alt="14-ssh-incident-timeline" src="https://github.com/user-attachments/assets/edda2e50-24eb-4bf4-bab6-34dfbf282029" />
 <img width="960" height="540" alt="15-ubuntu-firewall-configuration" src="https://github.com/user-attachments/assets/2cc32581-40bf-4ae2-93ec-b94a209e5735" />
+<img width="960" height="540" alt="16-ubuntu-firewall-log-validation" src="https://github.com/user-attachments/assets/cac5fb09-c200-430b-bc82-af5d5b9130f1" />
+
 
 
 

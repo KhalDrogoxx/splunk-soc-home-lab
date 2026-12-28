@@ -106,7 +106,7 @@ The investigation involved:
 
 ### Failed SSH Authentication
 
-![Failed SSH Authentication](../screenshots/09-ssh-failed-login-from-kali.png)
+![Failed SSH Authentication](<img width="960" height="540" alt="07-linux-auth-in-splunk" src="https://github.com/user-attachments/assets/b744c9b7-6712-4d1c-ba8f-dffc0b54c8dc" />)
 
 ### SPL Detection Rule
 

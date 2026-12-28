@@ -19,7 +19,7 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 - [x] Splunk running as a systemd service (auto-starts on boot)
 - [x] `soc_lab` index created, receiving port 9997 enabled
 - [x] Windows VM with Sysmon and Splunk Universal Forwarder, sending to splunk
-- [ ] Linux log forwarding
+- [x] Linux log forwarding
 - [ ] Attack simulations from Kali
 - [ ] Detection searches, alerts and dashboard
 - [ ] Incident reports with MITRE ATT&CK mapping

@@ -23,17 +23,18 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 - [x] Windows host with Sysmon and Splunk Universal Forwarder
 - [x] Linux authentication log monitoring
 - [x] Kali host-only network configuration
-- [ ] Attack simulations from Kali
+- [x] Attack simulations from Kali
   - [x] SSH password guessing
-  - [ ] Network reconnaissance
+  - [x] Network reconnaissance
 - [ ] Detection searches, alerts and dashboard
   - [x] SSH detection search
   - [x] Automated SSH alert
-  - [ ] Network reconnaissance detection
+  - [x] Network reconnaissance detection
+  - [x] Automated network port scan alert
   - [ ] SOC monitoring dashboard
-- [ ] Incident reports with MITRE ATT&CK mapping
+- [x] Incident reports with MITRE ATT&CK mapping
   - [x] INC-001 - SSH Password Guessing
-  - [ ] INC-002 - Network Reconnaissance
+  - [x] INC-002 - Network Reconnaissance
 
 ## Setup screenshots
 

@@ -51,6 +51,8 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="960" height="540" alt="15-ubuntu-firewall-configuration" src="https://github.com/user-attachments/assets/2cc32581-40bf-4ae2-93ec-b94a209e5735" />
 <img width="960" height="540" alt="16-ubuntu-firewall-log-validation" src="https://github.com/user-attachments/assets/cac5fb09-c200-430b-bc82-af5d5b9130f1" />
 <img width="960" height="540" alt="17-firewall-log-ingestion" src="https://github.com/user-attachments/assets/c2bd85dd-2bb4-4b82-9efa-6a89b31c1367" />
+<img width="558" height="503" alt="18-kali-network-reconnaissance" src="https://github.com/user-attachments/assets/8e9bc328-a530-4c44-bade-11d47caf9e7a" />
+
 
 
 

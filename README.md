@@ -61,7 +61,10 @@ The dashboard contains six monitoring panels:
 During validation, the dashboard displayed 126,958
 collected log events across six log sources.
 
-![SOC Monitoring Dashboard](screenshots/soc-monitoring-dashboard.png)
+<img width="960" height="540" alt="soc-monitoring-dashboard" src="https://github.com/user-attachments/assets/a270a10e-9485-466c-baef-8ca9895860d2" />
+<img width="960" height="540" alt="soc-monitoring-dashboard 1" src="https://github.com/user-attachments/assets/07025724-ab8b-4c92-95d2-aa96309a2799" />
+
+
 
 ## Skills Demonstrated
 

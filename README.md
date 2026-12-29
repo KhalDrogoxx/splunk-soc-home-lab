@@ -55,6 +55,8 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 <img width="960" height="540" alt="19-ubuntu-firewall-blocked-traffic" src="https://github.com/user-attachments/assets/0d8e7392-e04a-4e91-87d4-8e95696ae6c6" />
 <img width="960" height="540" alt="20-splunk-network-reconnaissance-events" src="https://github.com/user-attachments/assets/08a85c7c-3615-4c76-9dad-2189badad7fa" />
 <img width="960" height="540" alt="21-splunk-port-scan-detection" src="https://github.com/user-attachments/assets/2940a72e-0db2-46fa-b9b5-2ba6e02f24b5" />
+<img width="960" height="540" alt="16-port-scan-alert-triggered" src="https://github.com/user-attachments/assets/dbf9c248-9f30-4b43-b5c0-7ba62e950cc4" />
+
 
 
 

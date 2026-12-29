@@ -26,15 +26,65 @@ note: monitored windows machine is my laptop, cause the windows VM didn't run.
 - [x] Attack simulations from Kali
   - [x] SSH password guessing
   - [x] Network reconnaissance
-- [ ] Detection searches, alerts and dashboard
+- [x] Detection searches, alerts and dashboard
   - [x] SSH detection search
   - [x] Automated SSH alert
   - [x] Network reconnaissance detection
   - [x] Automated network port scan alert
-  - [ ] SOC monitoring dashboard
+  - [x] SOC monitoring dashboard
 - [x] Incident reports with MITRE ATT&CK mapping
   - [x] INC-001 - SSH Password Guessing
   - [x] INC-002 - Network Reconnaissance
+
+  ## Detection Rules
+
+| Rule ID | Detection Name | Severity | MITRE ATT&CK |
+|---|---|---|---|
+| SOC-001 | Repeated SSH Authentication Failures | Medium | T1110.001 |
+| SOC-002 | Potential Network Port Scan | Medium | T1046 |
+| SOC-003 | Suspicious PowerShell Execution | Medium | T1059.001 |
+
+## SOC Monitoring Dashboard
+
+A centralized Splunk dashboard was developed to monitor
+security-related events across Windows and Linux endpoints.
+
+The dashboard contains six monitoring panels:
+
+- Total Security Events
+- Events by Log Source
+- Security Events Over Time
+- SSH Authentication Failures
+- Potential Network Port Scans
+- Suspicious PowerShell Execution
+
+During validation, the dashboard displayed 126,958
+collected log events across six log sources.
+
+![SOC Monitoring Dashboard](screenshots/soc-monitoring-dashboard.png)
+
+## Skills Demonstrated
+
+- SIEM deployment and configuration
+- Windows and Linux log ingestion
+- Splunk Search Processing Language (SPL)
+- Regular expression field extraction
+- Security event monitoring
+- Detection engineering
+- Automated alert configuration
+- Network traffic analysis
+- Endpoint process monitoring
+- Incident investigation and documentation
+- MITRE ATT&CK mapping
+- SOC dashboard development
+
+## Project Status
+
+Completed - Version 1.0
+
+This project was developed in a controlled home lab
+environment for educational and defensive cybersecurity
+purposes.
 
 ## Setup screenshots
 

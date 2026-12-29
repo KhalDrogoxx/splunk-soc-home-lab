@@ -1,0 +1,83 @@
+# INC-003 — Suspicious PowerShell Execution
+
+## Incident Overview
+
+- Date: December 29, 2026
+- Alert: SOC-003 - Suspicious PowerShell Execution
+- Severity: Medium
+- Status: Closed
+- Classification: Authorized Lab Simulation
+- Data Source: Windows Sysmon
+- Event ID: 1 (Process Creation)
+
+## Incident Description
+
+A scheduled Splunk alert identified PowerShell execution
+with a potentially suspicious command-line argument
+on the monitored Windows endpoint.
+
+## MITRE ATT&CK Mapping
+
+- Tactic: Execution (TA0002)
+- Technique: Command and Scripting Interpreter
+- Sub-technique: PowerShell (T1059.001)
+
+## Investigation Findings
+
+| Field | Value |
+|---|---|
+| Host | Dimejis-PC |
+| Process | powershell.exe |
+| Event ID | 1 |
+| Suspicious Argument | -WindowStyle Hidden |
+| Detection Count | 1 |
+| Event Time | 17:32:50 |
+| Classification | Authorized Lab Simulation |
+
+## Detection Query
+
+```spl
+index=soc_lab source="XmlWinEventLog:Microsoft-Windows-Sysmon/Operational"
+| rex "<EventID[^>]*>(?<event_id>\d+)</EventID>"
+| where event_id="1"
+| rex "<Data Name=['\"]Image['\"]>(?<process>[^<]+)</Data>"
+| rex "<Data Name=['\"]CommandLine['\"]>(?<command_line>[^<]+)</Data>"
+| rex "<Data Name=['\"]User['\"]>(?<user>[^<]+)</Data>"
+| search (process="*powershell.exe" OR process="*pwsh.exe")
+| search (command_line="*-EncodedCommand*" OR command_line="*-ExecutionPolicy Bypass*" OR command_line="*-WindowStyle Hidden*")
+| table _time, host, user, process, command_line
+| sort - _time
+```
+
+## Evidence
+
+### PowerShell Execution Test
+
+![PowerShell Execution](../screenshots/windows-powershell-execution-test.png)
+
+### Suspicious PowerShell Detection
+
+![Detection](../screenshots/windows-suspicious-powershell-detection.png)
+
+### Triggered Alert
+
+![Triggered Alert](../screenshots/windows-powershell-triggered-alert.png)
+
+### Alert Investigation
+
+![Investigation](../screenshots/windows-powershell-alert-investigation.png)
+
+## Incident Resolution
+
+The activity was confirmed to be an authorized simulation
+performed to validate the detection rule.
+
+No containment or remediation was required.
+
+## Lessons Learned
+
+- Sysmon provides visibility into Windows process execution.
+- Splunk can detect potentially suspicious command-line arguments.
+- Automated alerts support continuous security monitoring.
+- Suspicious PowerShell arguments require contextual investigation.
+- Legitimate PowerShell activity may also trigger this detection.
